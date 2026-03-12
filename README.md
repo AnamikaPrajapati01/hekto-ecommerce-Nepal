@@ -3,7 +3,6 @@
 Full-stack e-commerce application with React (Vite) frontend and Node.js/Express backend.
 
 ## Setup
-
 ### Backend
 
 ```bash
@@ -13,7 +12,7 @@ cp .env.example .env   # Edit .env with your MongoDB URI, JWT secret, Cloudinary
 npm run dev
 ```
 
-Backend runs at `http://localhost:5000`
+
 
 ### Frontend
 
@@ -22,7 +21,7 @@ npm install
 npm run dev
 ```
 
-Frontend runs at `http://localhost:5173` (or next available port)
+
 
 ### Create Admin User
 
